@@ -26,3 +26,30 @@ Deploy: Vercel / Netlify — Build: npm run build, Output: dist
 
 ## Why this fixes your Bun error
 Your Bun binary at ~/.bun/bin/bun was corrupted (zsh tried to read the binary as a script). This project does NOT use Bun at all — only Node + npm + Vite.
+
+
+
+ssh-keygen -t ed25519 -C "akashok0766@gmail.com" -f ~/.ssh/id_ed25519 -N ""
+eval "$(ssh-agent -s)"
+ssh-add ~/.ssh/id_ed25519
+Generating public/private ed25519 key pair.
+Created directory '/Users/ashokkumar/.ssh'.
+Your identification has been saved in /Users/ashokkumar/.ssh/id_ed25519
+Your public key has been saved in /Users/ashokkumar/.ssh/id_ed25519.pub
+The key fingerprint is:
+SHA256:Au4mVgX53O+MR7+3f6KgtLMLLA4Wu6KK8cFV+mYQ77o akashok0766@gmail.com
+The key's randomart image is:
++--[ED25519 256]--+
+|    ..           |
+|    ..           |
+|    ooo.         |
+|   . Bo .        |
+|  . * o S.       |
+| . * = .  o      |
+|. O + B .=..     |
+|o= B = ooo+.. o .|
+|*.o E.  ==  o+.+o|
++----[SHA256]-----+
+Agent pid 76983
+Identity added: /Users/ashokkumar/.ssh/id_ed25519 (akashok0766@gmail.com)
+ashokkumar@MacBookPro ashok-portfolio-vite-npm-no-bun % 
